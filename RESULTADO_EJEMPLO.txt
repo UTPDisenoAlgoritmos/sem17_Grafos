@@ -1,0 +1,22 @@
+
+=== PRIM (costos en miles de soles) ===
+Elegir A-C (2) | visitados=[A, C] | costo=2
+Elegir B-C (1) | visitados=[A, C, B] | costo=3
+Elegir B-D (5) | visitados=[A, C, B, D] | costo=8
+Elegir D-E (2) | visitados=[A, C, B, D, E] | costo=10
+Elegir E-F (3) | visitados=[A, C, B, D, E, F] | costo=13
+Aristas: [A-C (2), B-C (1), B-D (5), D-E (2), E-F (3)]
+Cantidad: 5 | costo: 13 | inspecciones: 50
+
+=== KRUSKAL (costos en miles de soles) ===
+Aceptar B-C (1) | costo=1
+Aceptar A-C (2) | costo=3
+Aceptar D-E (2) | costo=5
+Aceptar E-F (3) | costo=8
+Descartar A-B (4) | forma ciclo
+Aceptar B-D (5) | costo=13
+Aristas: [B-C (1), A-C (2), D-E (2), E-F (3), B-D (5)]
+Cantidad: 5 | costo: 13 | inspecciones: 6
+Costos iguales: true
+Todos los enlaces: 48 | ahorro: 35 | presupuesto: 15
+Dentro del presupuesto
